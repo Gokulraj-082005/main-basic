@@ -1,0 +1,21 @@
+.hero{
+    font-size:30px;
+    background-color:aquamarine ;
+    text-align: center;
+
+}
+.name{
+   background-color: aqua;
+}
+body{
+ text-align: center;
+}
+.submit{
+background-color: rgb(0, 153, 255);
+}
+.id{
+    background-color: rgb(109, 109, 138);
+}
+.email{
+    background-color: black;
+}
